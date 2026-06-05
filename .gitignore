@@ -1,0 +1,6 @@
+# 忽略临时文件和敏感信息
+.env
+*.secret
+.DS_Store
+__pycache__/
+*.pyc
